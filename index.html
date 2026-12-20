@@ -21,6 +21,9 @@
         addButton.addEventListener("click", function() {
     const description = document.getElementById("description").value; 
             const amount = Number(document.getElementById("amount").value);
+            const item = document.createElement("li");
+item.textContent = description + ": " + amount;
+document.getElementById("transactions").appendChild(item);
 });
 </script>
 </body>
